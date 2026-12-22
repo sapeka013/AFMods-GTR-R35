@@ -75,8 +75,17 @@ Abra o instalador e clique em **Instalar** de novo. Se não funcionar, espere um
 
 ## <img src="./t-creditos.png" alt="Créditos e termos de uso" height="42">
 
-- **Mod:** AFMods (iuryaf).
+- **Criação e desenvolvimento:** AFMods (iuryaf).
+- **Modelo 3D, adaptação, scripts, interface e instalador:** AFMods.
 
-O nome AFMods, a logo, o instalador e os scripts são da AFMods, com todos os direitos reservados. 
+© 2026 AFMods. Todos os direitos reservados.
 
-Projeto de fãs, sem ligação com a Rockstar Games, a Nissan ou os projetos Vodka e LarpMoreBetter.
+**É proibido:**
+- Redistribuir ou republicar o mod sem autorização.
+- Comercializar o mod.
+- Modificar e redistribuir o projeto sem autorização.
+- Remover os créditos ou reivindicar sua autoria.
+
+Compartilhe exclusivamente o link oficial deste repositório.
+
+Projeto independente de fãs, sem vínculo oficial com a Rockstar Games, a Nissan ou os projetos Vodka e LarpMoreBetter.
