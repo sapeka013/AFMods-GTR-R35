@@ -75,9 +75,8 @@ Abra o instalador e clique em **Instalar** de novo. Se não funcionar, espere um
 
 ## <img src="./t-creditos.png" alt="Créditos e termos de uso" height="42">
 
-- **Mod:** AFMods (sapeka013).
-- **Modelo 3D do GT-R:** [PREENCHER: autor, link e licença], adaptado para o jogo.
+- **Mod:** AFMods (iuryaf).
 
-O nome AFMods, a logo, o instalador e os scripts são da AFMods, com todos os direitos reservados. O modelo 3D segue a licença do autor dele. **Não reposte o arquivo, não venda e não diga que é seu.** Compartilhe o link desta página.
+O nome AFMods, a logo, o instalador e os scripts são da AFMods, com todos os direitos reservados. 
 
 Projeto de fãs, sem ligação com a Rockstar Games, a Nissan ou os projetos Vodka e LarpMoreBetter.
