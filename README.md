@@ -1,8 +1,10 @@
+
 # AFMods-GTR-R35
+
 AFMods: Nissan GT-R R35 Nismo para GTA 6
-[README.md](https://github.com/user-attachments/files/36733960/README.md)
+
 <p align="center">
-  <img src="imagens/banner.png" alt="AFMods: GT-R R35 Nismo no lugar do Elegy de 1990, para GTA 6 no PC" width="100%">
+  <img src="./banner.png" alt="AFMods: GT-R R35 Nismo no lugar do Elegy de 1990, para GTA 6 no PC" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +13,7 @@ AFMods: Nissan GT-R R35 Nismo para GTA 6
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="imagens/baixar.png" alt="Baixar o instalador" width="300"></a>
+  <a href="../../releases/latest"><img src="./baixar.png" alt="Baixar o instalador" width="300"></a>
 </p>
 
 - **Carro completo:** carroceria, cabine e painel do R35, de perto e de longe.
@@ -19,7 +21,7 @@ AFMods: Nissan GT-R R35 Nismo para GTA 6
 - **Aerofólios da oficina** ajustados ao porta-malas.
 - **Instala e desinstala no mesmo programa**, sem trocar nenhum arquivo do jogo ou do launcher.
 
-## <img src="imagens/t-instalar.png" alt="Como instalar" height="42">
+## <img src="./t-instalar.png" alt="Como instalar" height="42">
 
 1. Abra o seu launcher uma vez, escolha a pasta do jogo e depois feche tudo.
 2. [Baixe o instalador](../../releases/latest) e abra o arquivo.
@@ -27,12 +29,12 @@ AFMods: Nissan GT-R R35 Nismo para GTA 6
 4. Quando aparecer a mensagem verde, abra o launcher normalmente e jogue.
 
 <p align="center">
-  <img src="imagens/instalador.png" alt="Janela do instalador com os botões Instalar e Desinstalar" width="720">
+  <img src="./instalador.png" alt="Janela do instalador com os botões Instalar e Desinstalar" width="720">
 </p>
 
 Para remover, abra o instalador e clique em **Desinstalar**. O Elegy original volta.
 
-## <img src="imagens/t-precisa.png" alt="O que você precisa" height="42">
+## <img src="./t-precisa.png" alt="O que você precisa" height="42">
 
 | Item | Versão |
 | --- | --- |
@@ -43,7 +45,7 @@ Para remover, abra o instalador e clique em **Desinstalar**. O Elegy original vo
 
 O mod não traz nenhum arquivo do jogo.
 
-## <img src="imagens/t-duvidas.png" alt="Se algo der errado" height="42">
+## <img src="./t-duvidas.png" alt="Se algo der errado" height="42">
 
 <details>
 <summary><b>O Windows mostrou um aviso azul</b></summary>
@@ -71,7 +73,7 @@ Abra o instalador e clique em **Instalar** de novo. Se não funcionar, espere um
 
 </details>
 
-## <img src="imagens/t-creditos.png" alt="Créditos e termos de uso" height="42">
+## <img src="./t-creditos.png" alt="Créditos e termos de uso" height="42">
 
 - **Mod:** AFMods (sapeka013).
 - **Modelo 3D do GT-R:** [PREENCHER: autor, link e licença], adaptado para o jogo.
